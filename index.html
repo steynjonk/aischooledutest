@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>AISchoolEDU Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="chat-container">
+
+  <div class="header">
+    🤖 AISchoolEDU Chat
+  </div>
+
+  <div id="chat" class="chat-box"></div>
+
+  <div class="input-area">
+
+    <select id="group">
+      <option>Groep 4</option>
+      <option>Groep 5</option>
+      <option>Groep 6</option>
+      <option>Groep 7</option>
+      <option>Groep 8</option>
+    </select>
+
+    <input type="file" id="file" accept=".pptx">
+
+    <button onclick="sendMessage()">
+      Verstuur 🚀
+    </button>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
